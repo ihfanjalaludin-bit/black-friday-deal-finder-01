@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder with real prices checked on 28 November 2026. Every deal names its store, its sale and usual price, and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">
+      <span class="beacon" aria-hidden="true">&#9679;</span>
+      <span class="brand-name">Bargain Beacon</span>
+    </a>
+    <p class="tagline">Black Friday &amp; Cyber Monday deals, checked by hand — no inflated “was” prices slip past the light.</p>
+    <p class="checked-line">All 35 deals checked <strong>28 Nov 2026, 09:00 WIB</strong> in live deal sources that name the store. Prices move fast — confirm at checkout.</p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="controls" aria-label="Find a deal">
+    <div class="control-row">
+      <label class="search-box">
+        <span class="visually-hidden">Search deals</span>
+        <input id="q" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+      </label>
+      <label class="select-wrap">Category
+        <select id="category"><option value="">All categories</option></select>
+      </label>
+      <label class="select-wrap">Store
+        <select id="store"><option value="">All stores</option></select>
+      </label>
+      <label class="select-wrap">Discount
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+          <option value="60">60% off or more</option>
+        </select>
+      </label>
+      <label class="select-wrap">Sort
+        <select id="sort">
+          <option value="discount">Biggest discount first</option>
+          <option value="saving">Biggest saving ($) first</option>
+          <option value="price-asc">Lowest price first</option>
+          <option value="price-desc">Highest price first</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+      <label class="check-wrap"><input id="newlows" type="checkbox"> New lows only</label>
+    </div>
+    <p class="stats" id="stats" aria-live="polite"></p>
+    <div class="verdict-key" aria-label="Verdict key">
+      <span class="key"><span class="badge badge-new-low">New low</span> lowest price ever</span>
+      <span class="key"><span class="badge badge-strong">Strong price</span> genuinely cheap</span>
+      <span class="key"><span class="badge badge-routine">Routine sale</span> small but real cut</span>
+      <span class="key"><span class="badge badge-inflated">Inflated list</span> sale price fair, “was” price padded</span>
+    </div>
+  </section>
+
+  <section id="grid" class="grid" aria-label="Deals"></section>
+  <p id="empty" class="empty" hidden>No deals match those filters. Loosen the discount or clear the search.</p>
+
+  <section id="detail" class="detail" hidden aria-label="Deal detail"></section>
+</main>
+
+<footer class="foot">
+  <h2>How these deals were checked</h2>
+  <p>Each price on this page was read on the morning of Black Friday 2026 (28 November, about 02:00 UTC) in a live deals source that names the store — The Shortcut, TechSpot, PC Guide, TradingView/Benzinga, Product Bible, 20SomethingFinance, Hunt4Freebies and Android Authority — or on the store's own product page as reported there. The “checked” time on every card is the time of that read, and the source is named on the card. Nothing here is a guess: a price with no source behind it is not listed.</p>
+  <p>The verdict on each deal compares the sale price with the usual street price, not just the advertised “was” price. A “new low” means the lowest price the source's history shows; “inflated list” means the sale price is fair but the list price is padded, so the claimed percentage overstates the saving. Prices and stock change through the weekend — the link on each card goes to the product at its store, so you can confirm before you buy.</p>
+  <p class="fineprint">Bargain Beacon is an independent deal finder. Prices in US dollars. Black Friday 27 Nov 2026; Cyber Monday 30 Nov 2026. Store names and product names belong to their owners.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
